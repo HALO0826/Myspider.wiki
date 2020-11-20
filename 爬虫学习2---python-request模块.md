@@ -15,3 +15,7 @@
    **requests.post(url, params, json, headers)**
    * 用于发送Post请求
    * 其他参数与requests.get类似
+4. 单用requests模块可以实现通用爬虫，用于爬取ajax和get获得的信息。
+   * F12打开开发者模式，观察network变化，如果有xhr请求，看请求url、请求方式、content-type、和响应标头。 确定正确的requests方式。
+
+   * 如果网页刷新出了新的内容，且url没有改变，则网页是以ajax方式更新内容，使用post方式获取服务器ajax响应
