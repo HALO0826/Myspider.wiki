@@ -10,7 +10,8 @@
 3. **requests.get(url, params, headers)**
    * 用于向url发送get请求,
    * params为字典类型;
-   * headers为请求头,常用于修改user-agent来进行UA伪装.
-  ** requests.post(url, params, json, headers)`**
+   * headers为请求头,常用于修改user-agent来进行UA伪装
+
+   **requests.post(url, params, json, headers)**
    * 用于发送Post请求
    * 其他参数与requests.get类似
